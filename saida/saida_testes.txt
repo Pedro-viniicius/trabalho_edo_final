@@ -1,0 +1,122 @@
+============================================================
+   TESTES DA ÁRVORE BINÁRIA DE BUSCA (Estruturas de Dados II)
+============================================================
+
+########################################################
+TESTE 1 - INSERCAO BASICA
+########################################################
+
+=== INSERINDO VALORES ===
+10 5 15 2 7 12 20
+
+=== PERCURSOS ===
+Pré-ordem: 10 5 2 7 15 12 20
+Em-ordem: 2 5 7 10 12 15 20
+Pós-ordem: 2 7 5 12 20 15 10
+
+=== INFORMAÇÕES ===
+Altura: 2
+Quantidade de nós: 7
+Quantidade de folhas: 4
+Menor valor: 2
+Maior valor: 20
+
+=== VERIFICAÇÕES ===
+[OK]     Em-ordem
+[OK]     Pré-ordem
+[OK]     Pós-ordem
+[OK]     Altura
+[OK]     Quantidade de nós
+[OK]     Quantidade de folhas
+
+########################################################
+TESTE 2 - BUSCA
+########################################################
+
+=== BUSCAS ===
+Buscar 7: encontrado
+Buscar 12: encontrado
+Buscar 99: não encontrado
+Buscar 1: não encontrado
+
+=== VERIFICAÇÕES ===
+[OK]     Buscar 7
+[OK]     Buscar 12
+[OK]     Buscar 99
+[OK]     Buscar 1
+
+########################################################
+TESTE 3 - MENOR E MAIOR VALOR
+########################################################
+
+=== INFORMAÇÕES ===
+Menor valor: 2
+Maior valor: 20
+
+=== VERIFICAÇÕES ===
+[OK]     Menor valor
+[OK]     Maior valor
+
+########################################################
+TESTE 4 - REMOVER NÓ FOLHA
+########################################################
+
+=== REMOÇÃO ===
+Removendo 2 (folha)
+Em-ordem: 5 7 10 12 15 20
+
+=== VERIFICAÇÕES ===
+[OK]     Em-ordem após remover folha 2
+
+########################################################
+TESTE 5 - REMOVER NÓ COM UM FILHO
+########################################################
+
+=== REMOÇÃO ===
+Removendo 7 (nó com um único filho: 6)
+Em-ordem: 2 5 6 10 15
+
+=== VERIFICAÇÕES ===
+[OK]     Em-ordem após remover nó com um filho 7
+
+########################################################
+TESTE 6 - REMOVER NÓ COM DOIS FILHOS
+########################################################
+
+=== REMOÇÃO ===
+Removendo 10 (nó com dois filhos)
+Sucessor em-ordem esperado: 12 (menor da subárvore direita)
+Nova raiz: 12
+Em-ordem: 2 5 7 12 15 20
+
+=== VERIFICAÇÕES ===
+[OK]     Sucessor em-ordem assumiu a posição (raiz = 12)
+[OK]     Em-ordem após remover nó com dois filhos 10
+
+########################################################
+TESTE 7 - ÁRVORE DEGENERADA
+########################################################
+
+=== INSERINDO VALORES ===
+1 2 3 4 5  (já em ordem crescente)
+
+=== INFORMAÇÕES ===
+Em-ordem: 1 2 3 4 5
+Altura: 4
+Quantidade de nós: 5
+Quantidade de folhas: 1
+
+=== VERIFICAÇÕES ===
+[OK]     Em-ordem
+[OK]     Altura (degenerada)
+[OK]     Quantidade de nós
+[OK]     Quantidade de folhas
+
+============================================================
+   RESUMO FINAL
+============================================================
+Total de verificações: 20
+Passaram (OK):         20
+Falharam (FALHOU):     0
+
+TODOS OS TESTES PASSARAM COM SUCESSO!
