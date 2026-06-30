@@ -2,9 +2,9 @@
 
 Projeto da disciplina **Estruturas de Dados II**.
 
-- **Aluno(a):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-- **Instituição:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-- **Professor(a):** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+- **Aluno(a):** Pedro Vinicius Marçal Naves Queiroz
+- **Instituição:** UFLA
+- **Professor(a):** ALYSSON ALEXANDER NAVES SILVA
 - **Disciplina:** Estruturas de Dados II
 - **Data:** 30/06/2026
 
